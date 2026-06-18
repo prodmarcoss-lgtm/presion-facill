@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presión Fácil</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Presión Fácil</h1>
+<form id="f">
+<input id="alta" type="number" placeholder="Presión alta" required>
+<input id="baja" type="number" placeholder="Presión baja" required>
+<input id="pulso" type="number" placeholder="Pulso" required>
+<input id="obs" type="text" placeholder="Observaciones">
+<button>Guardar</button>
+</form>
+<button id="pdf">Exportar (placeholder)</button>
+<table id="t"><thead><tr><th>Fecha</th><th>Alta</th><th>Baja</th><th>Pulso</th><th>Obs</th></tr></thead><tbody></tbody></table>
+<script src="app.js"></script>
+</body>
+</html>
